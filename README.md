@@ -1,6 +1,6 @@
 ﻿# Ashwin M P â€” AI & Automation Engineer @ Amazon
 
-> TEPPS Specialist (AI & Automation Engineer) at Amazon. I turn manual operations into systems that run themselves.
+> Technology Enabled Program and Product Support Specialist (TEPPS), AI & Automation Engineer at Amazon. I turn manual operations into systems that run themselves.
 
 ðŸ”— **Portfolio:** https://ashwinpranov.github.io/ &nbsp;Â·&nbsp; **RÃ©sumÃ©:** https://ashwinpranov.github.io/Ashwin_M_P_Resume.pdf
 ðŸ”— **LinkedIn:** https://www.linkedin.com/in/ashwinmp/ &nbsp;Â·&nbsp; **Email:** ashwinmp19@gmail.com
@@ -15,7 +15,7 @@ AI-powered automation across EU FBA Support and supply-chain operations at Amazo
 - ðŸ† **ACES Hackathon â€” 1st Place** Â· Amazon Boundary Breaker Award Â· Productivity & Maven (Top 10%)
 
 ## Experience
-- **TEPPS Specialist (AI & Automation Engineer)** â€” Amazon Â· Apr 2026 â€“ Present
+- **Technology Enabled Program and Product Support Specialist (TEPPS), AI & Automation Engineer** â€” Amazon Â· Apr 2026 â€“ Present
 - **Senior Quality Specialist** â€” Amazon Â· Apr 2025 â€“ Apr 2026
 - **Software Engineer** â€” Global Automation India Pvt Ltd Â· Jul 2024 â€“ Apr 2025
 
